@@ -1,5 +1,3 @@
-# Welcome to the thetrains wiki! 
-
 ## Useful links
 * [Network Rail Data Feeds](https://datafeeds.networkrail.co.uk/ntrod/login)
 * [Open Rail Data Wiki](https://wiki.openraildata.com//index.php?title=Main_Page)
