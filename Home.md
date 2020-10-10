@@ -11,3 +11,4 @@ db.BERTHS.find()  # To display all BERTH documents
 ```
 
 [SMART Data](http://datafeeds.networkrail.co.uk/ntrod/SupportingFileAuthenticate?type=SMART)
+[CORPUS Data](http://datafeeds.networkrail.co.uk/ntrod/SupportingFileAuthenticate?type=CORPUS)
