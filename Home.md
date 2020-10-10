@@ -9,3 +9,5 @@ mongo --username <MONGO_INITDB_ROOT_USERNAME> --password <MONGO_INITDB_ROOT_PASS
 use thetrains
 db.BERTHS.find()  # To display all BERTH documents
 ```
+
+[SMART Data](http://datafeeds.networkrail.co.uk/ntrod/SupportingFileAuthenticate?type=SMART)
